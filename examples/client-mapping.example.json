@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "example_only": true,
+  "clients": {
+    "CLIENT_A": {
+      "freshservice_context": "REPLACE_WITH_TRUSTED_WORKSPACE_OR_COMPANY_ID",
+      "allowed_platforms": [
+        "microsoft_365"
+      ],
+      "microsoft_365": {
+        "tenant_id": "REPLACE_WITH_VERIFIED_TENANT_ID",
+        "verified_domains": [
+          "client-a.example"
+        ],
+        "connection_alias": "m365-client-a",
+        "access_profile": "REPLACE_WITH_APPROVED_PROFILE"
+      },
+      "retention_policy": "REQUIRES_CLIENT_APPROVAL"
+    },
+    "CLIENT_B": {
+      "freshservice_context": "REPLACE_WITH_TRUSTED_WORKSPACE_OR_COMPANY_ID",
+      "allowed_platforms": [
+        "google_workspace"
+      ],
+      "google_workspace": {
+        "customer_id": "REPLACE_WITH_VERIFIED_CUSTOMER_ID",
+        "verified_domains": [
+          "client-b.example"
+        ],
+        "connection_alias": "workspace-client-b",
+        "access_profile": "REPLACE_WITH_APPROVED_PROFILE"
+      },
+      "retention_policy": "REQUIRES_CLIENT_APPROVAL"
+    }
+  }
+}

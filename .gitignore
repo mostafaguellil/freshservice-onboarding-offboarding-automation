@@ -1,0 +1,11 @@
+# Keep tenant configuration and credentials outside the public repository.
+.env
+.env.*
+secrets/
+private/
+*.pem
+*.pfx
+*.key
+*.log
+config/
+exports/
